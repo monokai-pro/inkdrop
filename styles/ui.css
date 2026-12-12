@@ -22,6 +22,18 @@
     --primary-color-hover: hsl(var(--hsl-monokai-primary));
     --secondary-color-hover: hsl(var(--hsl-monokai-secondary));
 
+    /* Focus */
+    --primary-color-focus: hsl(var(--hsl-monokai-primary));
+    --secondary-color-focus: hsl(var(--hsl-monokai-secondary));
+
+    /* Down */
+    --primary-color-down: hsl(var(--hsl-monokai-primary));
+    --secondary-color-down: hsl(var(--hsl-monokai-secondary));
+
+    /* Active */
+    --primary-color-active: hsl(var(--hsl-monokai-primary));
+    --secondary-color-active: hsl(var(--hsl-monokai-secondary));
+
     /* Form Input */
     --input-background: hsl(var(--hsl-monokai-input-bg));
 
